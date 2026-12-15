@@ -23,11 +23,13 @@ I'm a Computer Science graduate specializing in Artificial Intelligence and Mach
 - Explored Process Management, Backup & Recovery, Simple Diagnostic Agent, and Host Agent.
 - Gained practical exposure to enterprise IT operations and SAP technologies.
 
-## 🌐 Connect with Me
+## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/anish-bhowmik-667953257/))
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)]([YOUR_GITHUB_URL](https://github.com/Anishbhowmick2))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/anish-bhowmik-667953257/)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Anishbhowmick2)
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/dgHM0NHUP5/)
 
 ---
 
