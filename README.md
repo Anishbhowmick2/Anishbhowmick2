@@ -67,10 +67,9 @@ A machine learning project using multiple classification algorithms to predict c
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Anishbhowmick2&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Anishbhowmick2&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Anishbhowmick2&layout=compact&theme=tokyonight&langs_count=10)
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Anishbhowmick2&layout=compact&theme=tokyonight&langs_count=10)
 ---
 
 ⭐ Thanks for visiting my profile!
